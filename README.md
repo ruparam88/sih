@@ -2,8 +2,7 @@
 
 <div align="center">
 
-![RAG Explorer Logo](https://via.placeholder.com/200x100/4A90E2/FFFFFF?text=RAG+Explorer)
-
+![RAG Explorer](https://img.shields.io/badge/RAG-Explorer-4A90E2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDQgOUwxMC45MSA4LjI2TDEyIDJaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K)<br/>
 **A Powerful Retrieval-Augmented Generation System for Tourist Attractions**
 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://python.org)
