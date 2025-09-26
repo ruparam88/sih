@@ -1,0 +1,5439 @@
+{
+  "attractions": [
+    {
+      "id": 1,
+      "name": "Betla National Park ",
+      "experience": "Wildlife safari",
+      "description": "Beautiful wildlife sanctuary located in Hazaribagh district. Tiger spotting awaits visitors.",
+      "image_url": "https://example.com/images/attraction_1.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Hazaribagh",
+      "latitude": 23.929174,
+      "longitude": 84.99069,
+      "entry_fee": "₹100",
+      "best_season": [
+        "Post-monsoon",
+        "Summer",
+        "Monsoon"
+      ],
+      "avg_time_spent": "3-4 hours",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Budget",
+      "safety_rating": 4.1,
+      "popularity_score": 33,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": true,
+      "created_at": "2025-01-13T07:48:43.075825",
+      "updated_at": "2025-09-16T07:48:43.075871"
+    },
+    {
+      "id": 2,
+      "name": "Attraction 2 Spot",
+      "experience": "Sightseeing",
+      "description": "Beautiful cave located in Sahebganj district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_2.jpg",
+      "category": "Cave",
+      "district": "Sahebganj",
+      "latitude": 23.438581,
+      "longitude": 85.40178,
+      "entry_fee": "₹50",
+      "best_season": [
+        "Summer"
+      ],
+      "avg_time_spent": "1-2 hours",
+      "opening_hours": "24 hours",
+      "budget_level": "Budget",
+      "safety_rating": 3.7,
+      "popularity_score": 62,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2025-01-12T07:48:43.075935",
+      "updated_at": "2025-09-16T07:48:43.075942"
+    },
+    {
+      "id": 3,
+      "name": "Attraction 3 Place",
+      "experience": "Sightseeing",
+      "description": "Beautiful dam located in Khunti district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_3.jpg",
+      "category": "Dam",
+      "district": "Khunti",
+      "latitude": 23.868966,
+      "longitude": 84.900241,
+      "entry_fee": "₹50",
+      "best_season": [
+        "Winter",
+        "Summer",
+        "Post-monsoon"
+      ],
+      "avg_time_spent": "1-2 hours",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Luxury",
+      "safety_rating": 4.7,
+      "popularity_score": 12,
+      "wheelchair_accessible": true,
+      "parking_available": true,
+      "public_transport": true,
+      "created_at": "2025-06-26T07:48:43.075983",
+      "updated_at": "2025-09-16T07:48:43.075987"
+    },
+    {
+      "id": 4,
+      "name": "Rajmahal Hills Spot",
+      "experience": "Sunrise viewing",
+      "description": "Beautiful hill station located in Chatra district. Cool climate awaits visitors.",
+      "image_url": "https://example.com/images/attraction_4.jpg",
+      "category": "Hill Station",
+      "district": "Chatra",
+      "latitude": 23.692246,
+      "longitude": 85.011853,
+      "entry_fee": "Free",
+      "best_season": [
+        "Summer",
+        "Monsoon",
+        "Winter"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Mid-range",
+      "safety_rating": 3.6,
+      "popularity_score": 58,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2025-08-09T07:48:43.076029",
+      "updated_at": "2025-09-16T07:48:43.076034"
+    },
+    {
+      "id": 5,
+      "name": "Attraction 5 Spot",
+      "experience": "Sightseeing",
+      "description": "Beautiful park located in Sahebganj district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_5.jpg",
+      "category": "Park",
+      "district": "Sahebganj",
+      "latitude": 23.916273,
+      "longitude": 85.573939,
+      "entry_fee": "₹50",
+      "best_season": [
+        "Winter",
+        "Summer",
+        "Post-monsoon"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "24 hours",
+      "budget_level": "Luxury",
+      "safety_rating": 5.0,
+      "popularity_score": 68,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": true,
+      "created_at": "2025-05-04T07:48:43.076068",
+      "updated_at": "2025-09-16T07:48:43.076073"
+    },
+    {
+      "id": 6,
+      "name": "Pahari Mandir",
+      "experience": "Divine darshan",
+      "description": "Beautiful temple located in Latehar district. Religious ceremony awaits visitors.",
+      "image_url": "https://example.com/images/attraction_6.jpg",
+      "category": "Temple",
+      "district": "Latehar",
+      "latitude": 23.522108,
+      "longitude": 85.61274,
+      "entry_fee": "₹200",
+      "best_season": [
+        "Monsoon"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Budget",
+      "safety_rating": 3.8,
+      "popularity_score": 73,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2025-04-18T07:48:43.076108",
+      "updated_at": "2025-09-16T07:48:43.076113"
+    },
+    {
+      "id": 7,
+      "name": "Attraction 7 Place",
+      "experience": "Sightseeing",
+      "description": "Beautiful museum located in Godda district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_7.jpg",
+      "category": "Museum",
+      "district": "Godda",
+      "latitude": 23.702829,
+      "longitude": 85.083783,
+      "entry_fee": "₹10",
+      "best_season": [
+        "Summer",
+        "Post-monsoon"
+      ],
+      "avg_time_spent": "Full day",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Budget",
+      "safety_rating": 4.8,
+      "popularity_score": 13,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2025-03-03T07:48:43.076154",
+      "updated_at": "2025-09-16T07:48:43.076159"
+    },
+    {
+      "id": 8,
+      "name": "Attraction 8",
+      "experience": "Sightseeing",
+      "description": "Beautiful dam located in Seraikela-Kharsawan district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_8.jpg",
+      "category": "Dam",
+      "district": "Seraikela-Kharsawan",
+      "latitude": 23.648764,
+      "longitude": 84.976385,
+      "entry_fee": "₹50",
+      "best_season": [
+        "Monsoon",
+        "Summer",
+        "Winter"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Luxury",
+      "safety_rating": 3.9,
+      "popularity_score": 21,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2025-09-09T07:48:43.076192",
+      "updated_at": "2025-09-16T07:48:43.076196"
+    },
+    {
+      "id": 9,
+      "name": "Palamu Fort View",
+      "experience": "Historical exploration",
+      "description": "Beautiful historical site located in Hazaribagh district. Cultural journey awaits visitors.",
+      "image_url": "https://example.com/images/attraction_9.jpg",
+      "category": "Historical Site",
+      "district": "Hazaribagh",
+      "latitude": 24.425558,
+      "longitude": 85.551062,
+      "entry_fee": "₹50",
+      "best_season": [
+        "Summer",
+        "Post-monsoon",
+        "Monsoon"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Budget",
+      "safety_rating": 4.5,
+      "popularity_score": 31,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2024-09-22T07:48:43.076231",
+      "updated_at": "2025-09-16T07:48:43.076236"
+    },
+    {
+      "id": 10,
+      "name": "Hazaribagh National Park Place",
+      "experience": "Nature conservation",
+      "description": "Beautiful wildlife sanctuary located in Seraikela-Kharsawan district. Nature conservation awaits visitors.",
+      "image_url": "https://example.com/images/attraction_10.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Seraikela-Kharsawan",
+      "latitude": 23.889212,
+      "longitude": 85.520591,
+      "entry_fee": "₹100",
+      "best_season": [
+        "Post-monsoon"
+      ],
+      "avg_time_spent": "1-2 hours",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Luxury",
+      "safety_rating": 3.8,
+      "popularity_score": 15,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2025-08-01T07:48:43.076272",
+      "updated_at": "2025-09-16T07:48:43.076277"
+    },
+    {
+      "id": 11,
+      "name": "Attraction 11 ",
+      "experience": "Sightseeing",
+      "description": "Beautiful park located in Chatra district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_11.jpg",
+      "category": "Park",
+      "district": "Chatra",
+      "latitude": 23.751776,
+      "longitude": 85.421517,
+      "entry_fee": "Free",
+      "best_season": [
+        "Winter",
+        "Post-monsoon",
+        "Summer"
+      ],
+      "avg_time_spent": "1-2 hours",
+      "opening_hours": "24 hours",
+      "budget_level": "Mid-range",
+      "safety_rating": 4.4,
+      "popularity_score": 50,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2025-08-21T07:48:43.076312",
+      "updated_at": "2025-09-16T07:48:43.076336"
+    },
+    {
+      "id": 12,
+      "name": "Palamau Tiger Reserve Point",
+      "experience": "Wildlife safari",
+      "description": "Beautiful wildlife sanctuary located in Simdega district. Wildlife safari awaits visitors.",
+      "image_url": "https://example.com/images/attraction_12.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Simdega",
+      "latitude": 23.591246,
+      "longitude": 85.105771,
+      "entry_fee": "Free",
+      "best_season": [
+        "Winter"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "Sunrise to Sunset",
+      "budget_level": "Budget",
+      "safety_rating": 4.3,
+      "popularity_score": 15,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2025-04-11T07:48:43.076373",
+      "updated_at": "2025-09-16T07:48:43.076378"
+    },
+    {
+      "id": 13,
+      "name": "Jagannath Temple Point",
+      "experience": "Sacred rituals",
+      "description": "Beautiful temple located in Simdega district. Sacred rituals awaits visitors.",
+      "image_url": "https://example.com/images/attraction_13.jpg",
+      "category": "Temple",
+      "district": "Simdega",
+      "latitude": 23.578003,
+      "longitude": 84.998207,
+      "entry_fee": "₹50",
+      "best_season": [
+        "Summer"
+      ],
+      "avg_time_spent": "3-4 hours",
+      "opening_hours": "24 hours",
+      "budget_level": "Budget",
+      "safety_rating": 4.1,
+      "popularity_score": 91,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": true,
+      "created_at": "2025-09-15T07:48:43.076409",
+      "updated_at": "2025-09-16T07:48:43.076413"
+    },
+    {
+      "id": 14,
+      "name": "Jagannath Temple",
+      "experience": "Heritage walk",
+      "description": "Beautiful historical site located in Sahebganj district. Archaeological wonder awaits visitors.",
+      "image_url": "https://example.com/images/attraction_14.jpg",
+      "category": "Historical Site",
+      "district": "Sahebganj",
+      "latitude": 23.988445,
+      "longitude": 85.704601,
+      "entry_fee": "Free",
+      "best_season": [
+        "Winter",
+        "Post-monsoon",
+        "Summer"
+      ],
+      "avg_time_spent": "3-4 hours",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Mid-range",
+      "safety_rating": 3.8,
+      "popularity_score": 56,
+      "wheelchair_accessible": true,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2024-11-09T07:48:43.076447",
+      "updated_at": "2025-09-16T07:48:43.076451"
+    },
+    {
+      "id": 15,
+      "name": "Attraction 15 Point",
+      "experience": "Sightseeing",
+      "description": "Beautiful dam located in Bokaro district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_15.jpg",
+      "category": "Dam",
+      "district": "Bokaro",
+      "latitude": 23.302818,
+      "longitude": 85.560026,
+      "entry_fee": "₹50",
+      "best_season": [
+        "Summer",
+        "Winter"
+      ],
+      "avg_time_spent": "3-4 hours",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Mid-range",
+      "safety_rating": 4.6,
+      "popularity_score": 44,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2025-03-14T07:48:43.076486",
+      "updated_at": "2025-09-16T07:48:43.076490"
+    },
+    {
+      "id": 16,
+      "name": "Betla National Park Point",
+      "experience": "Tiger spotting",
+      "description": "Beautiful wildlife sanctuary located in Dumka district. Nature conservation awaits visitors.",
+      "image_url": "https://example.com/images/attraction_16.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Dumka",
+      "latitude": 23.536662,
+      "longitude": 85.529429,
+      "entry_fee": "Free",
+      "best_season": [
+        "Summer",
+        "Monsoon",
+        "Winter"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "Sunrise to Sunset",
+      "budget_level": "Luxury",
+      "safety_rating": 4.7,
+      "popularity_score": 1,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2025-04-16T07:48:43.076524",
+      "updated_at": "2025-09-16T07:48:43.076528"
+    },
+    {
+      "id": 17,
+      "name": "Attraction 17 ",
+      "experience": "Sightseeing",
+      "description": "Beautiful park located in Dumka district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_17.jpg",
+      "category": "Park",
+      "district": "Dumka",
+      "latitude": 23.190233,
+      "longitude": 84.997394,
+      "entry_fee": "₹20",
+      "best_season": [
+        "Winter",
+        "Post-monsoon",
+        "Summer"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Mid-range",
+      "safety_rating": 3.7,
+      "popularity_score": 37,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": true,
+      "created_at": "2025-06-17T07:48:43.076564",
+      "updated_at": "2025-09-16T07:48:43.076572"
+    },
+    {
+      "id": 18,
+      "name": "Hazaribagh National Park",
+      "experience": "Nature conservation",
+      "description": "Beautiful wildlife sanctuary located in Palamu district. Nature conservation awaits visitors.",
+      "image_url": "https://example.com/images/attraction_18.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Palamu",
+      "latitude": 24.036712,
+      "longitude": 85.428843,
+      "entry_fee": "Free",
+      "best_season": [
+        "Post-monsoon",
+        "Monsoon"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "24 hours",
+      "budget_level": "Mid-range",
+      "safety_rating": 4.8,
+      "popularity_score": 82,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": true,
+      "created_at": "2025-05-22T07:48:43.076636",
+      "updated_at": "2025-09-16T07:48:43.076653"
+    },
+    {
+      "id": 19,
+      "name": "Hazaribagh National Park View",
+      "experience": "Nature conservation",
+      "description": "Beautiful wildlife sanctuary located in Gumla district. Bird watching awaits visitors.",
+      "image_url": "https://example.com/images/attraction_19.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Gumla",
+      "latitude": 23.307392,
+      "longitude": 85.071784,
+      "entry_fee": "₹20",
+      "best_season": [
+        "Summer",
+        "Monsoon"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Luxury",
+      "safety_rating": 5.0,
+      "popularity_score": 65,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": true,
+      "created_at": "2025-05-11T07:48:43.076689",
+      "updated_at": "2025-09-16T07:48:43.076691"
+    },
+    {
+      "id": 20,
+      "name": "Attraction 20 Point",
+      "experience": "Sightseeing",
+      "description": "Beautiful dam located in Ranchi district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_20.jpg",
+      "category": "Dam",
+      "district": "Ranchi",
+      "latitude": 22.987461,
+      "longitude": 84.861034,
+      "entry_fee": "Free",
+      "best_season": [
+        "Monsoon"
+      ],
+      "avg_time_spent": "3-4 hours",
+      "opening_hours": "24 hours",
+      "budget_level": "Luxury",
+      "safety_rating": 3.7,
+      "popularity_score": 56,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2025-06-01T07:48:43.076715",
+      "updated_at": "2025-09-16T07:48:43.076717"
+    },
+    {
+      "id": 21,
+      "name": "Rock Garden Lake Point",
+      "experience": "Lakeside picnic",
+      "description": "Beautiful lake located in Deoghar district. Lakeside picnic awaits visitors.",
+      "image_url": "https://example.com/images/attraction_21.jpg",
+      "category": "Lake",
+      "district": "Deoghar",
+      "latitude": 24.645783,
+      "longitude": 86.605906,
+      "entry_fee": "₹10",
+      "best_season": [
+        "Monsoon"
+      ],
+      "avg_time_spent": "1-2 hours",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Budget",
+      "safety_rating": 4.5,
+      "popularity_score": 17,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2024-11-22T07:48:43.076737",
+      "updated_at": "2025-09-16T07:48:43.076740"
+    },
+    {
+      "id": 22,
+      "name": "Panchet Dam",
+      "experience": "Boating experience",
+      "description": "Beautiful lake located in Pakur district. Lakeside picnic awaits visitors.",
+      "image_url": "https://example.com/images/attraction_22.jpg",
+      "category": "Lake",
+      "district": "Pakur",
+      "latitude": 23.587329,
+      "longitude": 85.461795,
+      "entry_fee": "₹20",
+      "best_season": [
+        "Post-monsoon",
+        "Summer"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Budget",
+      "safety_rating": 4.8,
+      "popularity_score": 41,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2025-06-29T07:48:43.076759",
+      "updated_at": "2025-09-16T07:48:43.076760"
+    },
+    {
+      "id": 23,
+      "name": "Maluti Temples Place",
+      "experience": "Historical exploration",
+      "description": "Beautiful historical site located in Hazaribagh district. Historical exploration awaits visitors.",
+      "image_url": "https://example.com/images/attraction_23.jpg",
+      "category": "Historical Site",
+      "district": "Hazaribagh",
+      "latitude": 23.873759,
+      "longitude": 85.501431,
+      "entry_fee": "Free",
+      "best_season": [
+        "Winter",
+        "Summer",
+        "Monsoon"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Budget",
+      "safety_rating": 4.8,
+      "popularity_score": 8,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2024-11-29T07:48:43.076779",
+      "updated_at": "2025-09-16T07:48:43.076781"
+    },
+    {
+      "id": 24,
+      "name": "Rajmahal Hills ",
+      "experience": "Cool climate",
+      "description": "Beautiful hill station located in Pakur district. Nature walks awaits visitors.",
+      "image_url": "https://example.com/images/attraction_24.jpg",
+      "category": "Hill Station",
+      "district": "Pakur",
+      "latitude": 23.822828,
+      "longitude": 85.002897,
+      "entry_fee": "₹50",
+      "best_season": [
+        "Monsoon",
+        "Winter"
+      ],
+      "avg_time_spent": "3-4 hours",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Budget",
+      "safety_rating": 4.7,
+      "popularity_score": 53,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2024-11-04T07:48:43.076803",
+      "updated_at": "2025-09-16T07:48:43.076804"
+    },
+    {
+      "id": 25,
+      "name": "Parasnath Hill Point",
+      "experience": "Cool climate",
+      "description": "Beautiful hill station located in Hazaribagh district. Sunrise viewing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_25.jpg",
+      "category": "Hill Station",
+      "district": "Hazaribagh",
+      "latitude": 23.729206,
+      "longitude": 85.100255,
+      "entry_fee": "₹200",
+      "best_season": [
+        "Monsoon",
+        "Post-monsoon",
+        "Summer"
+      ],
+      "avg_time_spent": "Full day",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Luxury",
+      "safety_rating": 3.6,
+      "popularity_score": 51,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2024-12-16T07:48:43.076836",
+      "updated_at": "2025-09-16T07:48:43.076838"
+    },
+    {
+      "id": 26,
+      "name": "Attraction 26",
+      "experience": "Sightseeing",
+      "description": "Beautiful cave located in Ramgarh district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_26.jpg",
+      "category": "Cave",
+      "district": "Ramgarh",
+      "latitude": 24.016451,
+      "longitude": 85.539373,
+      "entry_fee": "₹100",
+      "best_season": [
+        "Monsoon",
+        "Post-monsoon"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "Sunrise to Sunset",
+      "budget_level": "Budget",
+      "safety_rating": 4.7,
+      "popularity_score": 73,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2024-12-27T07:48:43.076857",
+      "updated_at": "2025-09-16T07:48:43.076859"
+    },
+    {
+      "id": 27,
+      "name": "Betla National Park",
+      "experience": "Wildlife safari",
+      "description": "Beautiful wildlife sanctuary located in Dhanbad district. Wildlife safari awaits visitors.",
+      "image_url": "https://example.com/images/attraction_27.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Dhanbad",
+      "latitude": 23.486632,
+      "longitude": 86.024272,
+      "entry_fee": "₹100",
+      "best_season": [
+        "Winter",
+        "Summer"
+      ],
+      "avg_time_spent": "3-4 hours",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Budget",
+      "safety_rating": 4.4,
+      "popularity_score": 15,
+      "wheelchair_accessible": true,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2025-08-02T07:48:43.076878",
+      "updated_at": "2025-09-16T07:48:43.076880"
+    },
+    {
+      "id": 28,
+      "name": "Palamau Tiger Reserve",
+      "experience": "Nature conservation",
+      "description": "Beautiful wildlife sanctuary located in Dhanbad district. Nature conservation awaits visitors.",
+      "image_url": "https://example.com/images/attraction_28.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Dhanbad",
+      "latitude": 23.364921,
+      "longitude": 86.135703,
+      "entry_fee": "₹10",
+      "best_season": [
+        "Post-monsoon"
+      ],
+      "avg_time_spent": "3-4 hours",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Luxury",
+      "safety_rating": 4.7,
+      "popularity_score": 97,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2024-10-30T07:48:43.076897",
+      "updated_at": "2025-09-16T07:48:43.076899"
+    },
+    {
+      "id": 29,
+      "name": "Attraction 29",
+      "experience": "Sightseeing",
+      "description": "Beautiful cave located in Hazaribagh district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_29.jpg",
+      "category": "Cave",
+      "district": "Hazaribagh",
+      "latitude": 24.324985,
+      "longitude": 85.504148,
+      "entry_fee": "₹200",
+      "best_season": [
+        "Post-monsoon",
+        "Monsoon"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "Sunrise to Sunset",
+      "budget_level": "Mid-range",
+      "safety_rating": 4.2,
+      "popularity_score": 20,
+      "wheelchair_accessible": true,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2025-05-19T07:48:43.076917",
+      "updated_at": "2025-09-16T07:48:43.076919"
+    },
+    {
+      "id": 30,
+      "name": "Attraction 30",
+      "experience": "Sightseeing",
+      "description": "Beautiful park located in Chatra district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_30.jpg",
+      "category": "Park",
+      "district": "Chatra",
+      "latitude": 24.048077,
+      "longitude": 85.195507,
+      "entry_fee": "₹20",
+      "best_season": [
+        "Post-monsoon",
+        "Monsoon"
+      ],
+      "avg_time_spent": "Full day",
+      "opening_hours": "24 hours",
+      "budget_level": "Luxury",
+      "safety_rating": 4.6,
+      "popularity_score": 93,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2024-12-04T07:48:43.076939",
+      "updated_at": "2025-09-16T07:48:43.076941"
+    },
+    {
+      "id": 31,
+      "name": "Attraction 31",
+      "experience": "Sightseeing",
+      "description": "Beautiful park located in Ramgarh district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_31.jpg",
+      "category": "Park",
+      "district": "Ramgarh",
+      "latitude": 23.34999,
+      "longitude": 85.377054,
+      "entry_fee": "₹10",
+      "best_season": [
+        "Post-monsoon"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Mid-range",
+      "safety_rating": 4.0,
+      "popularity_score": 33,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2025-04-30T07:48:43.076958",
+      "updated_at": "2025-09-16T07:48:43.076960"
+    },
+    {
+      "id": 32,
+      "name": "Hazaribagh National Park",
+      "experience": "Tiger spotting",
+      "description": "Beautiful wildlife sanctuary located in Dhanbad district. Tiger spotting awaits visitors.",
+      "image_url": "https://example.com/images/attraction_32.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Dhanbad",
+      "latitude": 23.812634,
+      "longitude": 86.696837,
+      "entry_fee": "₹10",
+      "best_season": [
+        "Post-monsoon"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Luxury",
+      "safety_rating": 4.9,
+      "popularity_score": 96,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2024-10-26T07:48:43.076981",
+      "updated_at": "2025-09-16T07:48:43.076983"
+    },
+    {
+      "id": 33,
+      "name": "Rock Garden Lake",
+      "experience": "Boating experience",
+      "description": "Beautiful lake located in Sahebganj district. Lakeside picnic awaits visitors.",
+      "image_url": "https://example.com/images/attraction_33.jpg",
+      "category": "Lake",
+      "district": "Sahebganj",
+      "latitude": 23.462865,
+      "longitude": 84.864854,
+      "entry_fee": "₹10",
+      "best_season": [
+        "Monsoon"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Budget",
+      "safety_rating": 4.8,
+      "popularity_score": 9,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2025-07-20T07:48:43.077001",
+      "updated_at": "2025-09-16T07:48:43.077002"
+    },
+    {
+      "id": 34,
+      "name": "Betla National Park Point",
+      "experience": "Nature conservation",
+      "description": "Beautiful wildlife sanctuary located in Ranchi district. Tiger spotting awaits visitors.",
+      "image_url": "https://example.com/images/attraction_34.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Ranchi",
+      "latitude": 23.297431,
+      "longitude": 85.750938,
+      "entry_fee": "₹100",
+      "best_season": [
+        "Summer"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "Sunrise to Sunset",
+      "budget_level": "Luxury",
+      "safety_rating": 4.7,
+      "popularity_score": 87,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2025-08-06T07:48:43.077021",
+      "updated_at": "2025-09-16T07:48:43.077022"
+    },
+    {
+      "id": 35,
+      "name": "Attraction 35 Place",
+      "experience": "Sightseeing",
+      "description": "Beautiful dam located in Khunti district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_35.jpg",
+      "category": "Dam",
+      "district": "Khunti",
+      "latitude": 23.513622,
+      "longitude": 85.391108,
+      "entry_fee": "₹20",
+      "best_season": [
+        "Summer",
+        "Monsoon"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Luxury",
+      "safety_rating": 4.7,
+      "popularity_score": 38,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2025-07-15T07:48:43.077040",
+      "updated_at": "2025-09-16T07:48:43.077042"
+    },
+    {
+      "id": 36,
+      "name": "Hirni Falls",
+      "experience": "Monsoon beauty",
+      "description": "Beautiful waterfall located in Bokaro district. Nature photography awaits visitors.",
+      "image_url": "https://example.com/images/attraction_36.jpg",
+      "category": "Waterfall",
+      "district": "Bokaro",
+      "latitude": 23.6495,
+      "longitude": 85.606097,
+      "entry_fee": "Free",
+      "best_season": [
+        "Summer",
+        "Post-monsoon",
+        "Winter"
+      ],
+      "avg_time_spent": "1-2 hours",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Luxury",
+      "safety_rating": 4.0,
+      "popularity_score": 5,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2024-09-23T07:48:43.077060",
+      "updated_at": "2025-09-16T07:48:43.077062"
+    },
+    {
+      "id": 37,
+      "name": "Attraction 37 Spot",
+      "experience": "Sightseeing",
+      "description": "Beautiful dam located in Pakur district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_37.jpg",
+      "category": "Dam",
+      "district": "Pakur",
+      "latitude": 23.481576,
+      "longitude": 85.769966,
+      "entry_fee": "₹200",
+      "best_season": [
+        "Monsoon",
+        "Post-monsoon",
+        "Winter"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "24 hours",
+      "budget_level": "Budget",
+      "safety_rating": 4.2,
+      "popularity_score": 59,
+      "wheelchair_accessible": true,
+      "parking_available": true,
+      "public_transport": true,
+      "created_at": "2025-05-10T07:48:43.077081",
+      "updated_at": "2025-09-16T07:48:43.077083"
+    },
+    {
+      "id": 38,
+      "name": "Jagannath Temple ",
+      "experience": "Sacred rituals",
+      "description": "Beautiful temple located in Chatra district. Sacred rituals awaits visitors.",
+      "image_url": "https://example.com/images/attraction_38.jpg",
+      "category": "Temple",
+      "district": "Chatra",
+      "latitude": 23.965315,
+      "longitude": 84.803212,
+      "entry_fee": "Free",
+      "best_season": [
+        "Monsoon",
+        "Winter",
+        "Summer"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "24 hours",
+      "budget_level": "Budget",
+      "safety_rating": 4.4,
+      "popularity_score": 85,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2024-12-08T07:48:43.077102",
+      "updated_at": "2025-09-16T07:48:43.077104"
+    },
+    {
+      "id": 39,
+      "name": "Attraction 39 View",
+      "experience": "Sightseeing",
+      "description": "Beautiful dam located in Hazaribagh district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_39.jpg",
+      "category": "Dam",
+      "district": "Hazaribagh",
+      "latitude": 23.93721,
+      "longitude": 84.925345,
+      "entry_fee": "₹50",
+      "best_season": [
+        "Monsoon",
+        "Winter",
+        "Summer"
+      ],
+      "avg_time_spent": "1-2 hours",
+      "opening_hours": "Sunrise to Sunset",
+      "budget_level": "Luxury",
+      "safety_rating": 4.5,
+      "popularity_score": 29,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2025-02-22T07:48:43.077124",
+      "updated_at": "2025-09-16T07:48:43.077126"
+    },
+    {
+      "id": 40,
+      "name": "Jagannath Temple",
+      "experience": "Archaeological wonder",
+      "description": "Beautiful historical site located in Lohardaga district. Cultural journey awaits visitors.",
+      "image_url": "https://example.com/images/attraction_40.jpg",
+      "category": "Historical Site",
+      "district": "Lohardaga",
+      "latitude": 23.736065,
+      "longitude": 84.843185,
+      "entry_fee": "Free",
+      "best_season": [
+        "Post-monsoon",
+        "Monsoon",
+        "Winter"
+      ],
+      "avg_time_spent": "Full day",
+      "opening_hours": "9:00 AM - 5:00 PM",
+      "budget_level": "Mid-range",
+      "safety_rating": 4.4,
+      "popularity_score": 56,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2024-11-27T07:48:43.077143",
+      "updated_at": "2025-09-16T07:48:43.077145"
+    },
+    {
+      "id": 41,
+      "name": "Dewri Temple Place",
+      "experience": "Divine darshan",
+      "description": "Beautiful temple located in Seraikela-Kharsawan district. Spiritual pilgrimage awaits visitors.",
+      "image_url": "https://example.com/images/attraction_41.jpg",
+      "category": "Temple",
+      "district": "Seraikela-Kharsawan",
+      "latitude": 23.498832,
+      "longitude": 84.963309,
+      "entry_fee": "₹10",
+      "best_season": [
+        "Post-monsoon",
+        "Monsoon"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "24 hours",
+      "budget_level": "Luxury",
+      "safety_rating": 4.1,
+      "popularity_score": 16,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2025-01-29T07:48:43.077162",
+      "updated_at": "2025-09-16T07:48:43.077164"
+    },
+    {
+      "id": 42,
+      "name": "Attraction 42",
+      "experience": "Sightseeing",
+      "description": "Beautiful museum located in Gumla district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_42.jpg",
+      "category": "Museum",
+      "district": "Gumla",
+      "latitude": 23.735925,
+      "longitude": 84.966213,
+      "entry_fee": "₹200",
+      "best_season": [
+        "Monsoon"
+      ],
+      "avg_time_spent": "Full day",
+      "opening_hours": "24 hours",
+      "budget_level": "Budget",
+      "safety_rating": 3.6,
+      "popularity_score": 30,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2024-11-18T07:48:43.077182",
+      "updated_at": "2025-09-16T07:48:43.077183"
+    },
+    {
+      "id": 43,
+      "name": "Dewri Temple ",
+      "experience": "Spiritual pilgrimage",
+      "description": "Beautiful temple located in Palamu district. Divine darshan awaits visitors.",
+      "image_url": "https://example.com/images/attraction_43.jpg",
+      "category": "Temple",
+      "district": "Palamu",
+      "latitude": 23.412631,
+      "longitude": 85.540026,
+      "entry_fee": "₹10",
+      "best_season": [
+        "Summer"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "Sunrise to Sunset",
+      "budget_level": "Budget",
+      "safety_rating": 4.0,
+      "popularity_score": 50,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": false,
+      "created_at": "2025-05-11T07:48:43.077201",
+      "updated_at": "2025-09-16T07:48:43.077202"
+    },
+    {
+      "id": 44,
+      "name": "Rajmahal Hills",
+      "experience": "Hill station retreat",
+      "description": "Beautiful hill station located in Chatra district. Sunrise viewing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_44.jpg",
+      "category": "Hill Station",
+      "district": "Chatra",
+      "latitude": 23.485954,
+      "longitude": 85.471006,
+      "entry_fee": "Free",
+      "best_season": [
+        "Post-monsoon",
+        "Monsoon"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "24 hours",
+      "budget_level": "Luxury",
+      "safety_rating": 3.9,
+      "popularity_score": 9,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": true,
+      "created_at": "2025-06-06T07:48:43.077221",
+      "updated_at": "2025-09-16T07:48:43.077222"
+    },
+    {
+      "id": 45,
+      "name": "Attraction 45",
+      "experience": "Sightseeing",
+      "description": "Beautiful park located in Seraikela-Kharsawan district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_45.jpg",
+      "category": "Park",
+      "district": "Seraikela-Kharsawan",
+      "latitude": 23.826155,
+      "longitude": 85.399857,
+      "entry_fee": "₹200",
+      "best_season": [
+        "Monsoon"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "Sunrise to Sunset",
+      "budget_level": "Budget",
+      "safety_rating": 4.2,
+      "popularity_score": 81,
+      "wheelchair_accessible": false,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2025-02-11T07:48:43.077239",
+      "updated_at": "2025-09-16T07:48:43.077241"
+    },
+    {
+      "id": 46,
+      "name": "Netarhat Spot",
+      "experience": "Hill station retreat",
+      "description": "Beautiful hill station located in Latehar district. Nature walks awaits visitors.",
+      "image_url": "https://example.com/images/attraction_46.jpg",
+      "category": "Hill Station",
+      "district": "Latehar",
+      "latitude": 23.667863,
+      "longitude": 85.389448,
+      "entry_fee": "Free",
+      "best_season": [
+        "Post-monsoon",
+        "Summer",
+        "Winter"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "24 hours",
+      "budget_level": "Luxury",
+      "safety_rating": 3.6,
+      "popularity_score": 95,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2025-06-26T07:48:43.077258",
+      "updated_at": "2025-09-16T07:48:43.077260"
+    },
+    {
+      "id": 47,
+      "name": "Maithon Dam Place",
+      "experience": "Boating experience",
+      "description": "Beautiful lake located in Dumka district. Lakeside picnic awaits visitors.",
+      "image_url": "https://example.com/images/attraction_47.jpg",
+      "category": "Lake",
+      "district": "Dumka",
+      "latitude": 23.184255,
+      "longitude": 84.974115,
+      "entry_fee": "₹10",
+      "best_season": [
+        "Monsoon",
+        "Summer",
+        "Winter"
+      ],
+      "avg_time_spent": "Half day",
+      "opening_hours": "24 hours",
+      "budget_level": "Budget",
+      "safety_rating": 4.8,
+      "popularity_score": 11,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2025-01-21T07:48:43.077279",
+      "updated_at": "2025-09-16T07:48:43.077289"
+    },
+    {
+      "id": 48,
+      "name": "Palamau Tiger Reserve Place",
+      "experience": "Tiger spotting",
+      "description": "Beautiful wildlife sanctuary located in Hazaribagh district. Wildlife safari awaits visitors.",
+      "image_url": "https://example.com/images/attraction_48.jpg",
+      "category": "Wildlife Sanctuary",
+      "district": "Hazaribagh",
+      "latitude": 23.619789,
+      "longitude": 85.071975,
+      "entry_fee": "₹10",
+      "best_season": [
+        "Monsoon"
+      ],
+      "avg_time_spent": "1-2 hours",
+      "opening_hours": "24 hours",
+      "budget_level": "Budget",
+      "safety_rating": 3.7,
+      "popularity_score": 76,
+      "wheelchair_accessible": true,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2025-01-31T07:48:43.077308",
+      "updated_at": "2025-09-16T07:48:43.077310"
+    },
+    {
+      "id": 49,
+      "name": "Dassam Falls",
+      "experience": "Trekking adventure",
+      "description": "Beautiful waterfall located in Dumka district. Nature photography awaits visitors.",
+      "image_url": "https://example.com/images/attraction_49.jpg",
+      "category": "Waterfall",
+      "district": "Dumka",
+      "latitude": 23.365929,
+      "longitude": 85.114807,
+      "entry_fee": "₹100",
+      "best_season": [
+        "Monsoon",
+        "Post-monsoon"
+      ],
+      "avg_time_spent": "2-3 hours",
+      "opening_hours": "6:00 AM - 6:00 PM",
+      "budget_level": "Luxury",
+      "safety_rating": 4.0,
+      "popularity_score": 57,
+      "wheelchair_accessible": false,
+      "parking_available": false,
+      "public_transport": true,
+      "created_at": "2025-09-11T07:48:43.077327",
+      "updated_at": "2025-09-16T07:48:43.077329"
+    },
+    {
+      "id": 50,
+      "name": "Attraction 50 Point",
+      "experience": "Sightseeing",
+      "description": "Beautiful cave located in Lohardaga district. Sightseeing awaits visitors.",
+      "image_url": "https://example.com/images/attraction_50.jpg",
+      "category": "Cave",
+      "district": "Lohardaga",
+      "latitude": 23.518557,
+      "longitude": 85.472693,
+      "entry_fee": "₹50",
+      "best_season": [
+        "Summer",
+        "Monsoon"
+      ],
+      "avg_time_spent": "3-4 hours",
+      "opening_hours": "24 hours",
+      "budget_level": "Mid-range",
+      "safety_rating": 3.6,
+      "popularity_score": 48,
+      "wheelchair_accessible": true,
+      "parking_available": true,
+      "public_transport": false,
+      "created_at": "2024-10-17T07:48:43.077347",
+      "updated_at": "2025-09-16T07:48:43.077349"
+    }
+  ],
+  "best_for": [
+    {
+      "attraction_id": 1,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 1,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 1,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 2,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 2,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 3,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 3,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 3,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 3,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 4,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 4,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 5,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 5,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 5,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 6,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 6,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 6,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 6,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 7,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 7,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 8,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 8,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 8,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 8,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 9,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 9,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 10,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 10,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 10,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 10,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 11,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 11,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 11,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 11,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 12,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 12,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 12,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 13,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 13,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 13,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 14,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 14,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 14,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 15,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 15,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 15,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 15,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 16,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 16,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 16,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 17,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 17,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 18,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 18,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 19,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 19,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 20,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 20,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 20,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 21,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 21,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 21,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 22,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 22,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 22,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 23,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 23,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 24,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 24,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 24,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 25,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 25,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 25,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 25,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 26,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 26,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 26,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 26,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 27,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 27,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 27,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 28,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 28,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 28,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 28,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 29,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 29,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 29,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 30,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 30,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 31,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 31,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 31,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 32,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 32,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 32,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 33,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 33,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 33,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 33,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 34,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 34,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 34,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 35,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 35,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 35,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 35,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 36,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 36,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 37,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 37,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 38,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 38,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 38,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 38,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 39,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 39,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 40,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 40,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 41,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 41,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 41,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 42,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 42,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 42,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 43,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 43,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 44,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 44,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 44,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 45,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 45,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 45,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 45,
+      "best_for": "Nature lovers"
+    },
+    {
+      "attraction_id": 46,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 46,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 46,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 47,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 47,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 48,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 48,
+      "best_for": "Photographers"
+    },
+    {
+      "attraction_id": 49,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 49,
+      "best_for": "Families"
+    },
+    {
+      "attraction_id": 49,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 50,
+      "best_for": "Adventure seekers"
+    },
+    {
+      "attraction_id": 50,
+      "best_for": "Solo travelers"
+    },
+    {
+      "attraction_id": 50,
+      "best_for": "Couples"
+    },
+    {
+      "attraction_id": 50,
+      "best_for": "Nature lovers"
+    }
+  ],
+  "tags": [
+    {
+      "attraction_id": 1,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 1,
+      "tag": "wildlife"
+    },
+    {
+      "attraction_id": 1,
+      "tag": "forest"
+    },
+    {
+      "attraction_id": 1,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 2,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 2,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 2,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 3,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 3,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 3,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 4,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 4,
+      "tag": "climate"
+    },
+    {
+      "attraction_id": 4,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 4,
+      "tag": "hill station"
+    },
+    {
+      "attraction_id": 5,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 5,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 5,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 5,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 6,
+      "tag": "spiritual"
+    },
+    {
+      "attraction_id": 6,
+      "tag": "pilgrimage"
+    },
+    {
+      "attraction_id": 6,
+      "tag": "worship"
+    },
+    {
+      "attraction_id": 6,
+      "tag": "temple"
+    },
+    {
+      "attraction_id": 6,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 6,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 7,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 7,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 7,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 7,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 8,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 8,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 8,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 8,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 9,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 9,
+      "tag": "ancient"
+    },
+    {
+      "attraction_id": 9,
+      "tag": "architecture"
+    },
+    {
+      "attraction_id": 10,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 10,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 10,
+      "tag": "conservation"
+    },
+    {
+      "attraction_id": 10,
+      "tag": "safari"
+    },
+    {
+      "attraction_id": 10,
+      "tag": "animals"
+    },
+    {
+      "attraction_id": 10,
+      "tag": "wildlife"
+    },
+    {
+      "attraction_id": 11,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 11,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 11,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 11,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 12,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 12,
+      "tag": "wildlife"
+    },
+    {
+      "attraction_id": 12,
+      "tag": "safari"
+    },
+    {
+      "attraction_id": 12,
+      "tag": "forest"
+    },
+    {
+      "attraction_id": 13,
+      "tag": "pilgrimage"
+    },
+    {
+      "attraction_id": 13,
+      "tag": "spiritual"
+    },
+    {
+      "attraction_id": 13,
+      "tag": "religious"
+    },
+    {
+      "attraction_id": 14,
+      "tag": "heritage"
+    },
+    {
+      "attraction_id": 14,
+      "tag": "monument"
+    },
+    {
+      "attraction_id": 14,
+      "tag": "architecture"
+    },
+    {
+      "attraction_id": 14,
+      "tag": "culture"
+    },
+    {
+      "attraction_id": 14,
+      "tag": "ancient"
+    },
+    {
+      "attraction_id": 14,
+      "tag": "historical"
+    },
+    {
+      "attraction_id": 15,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 15,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 15,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 15,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 16,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 16,
+      "tag": "forest"
+    },
+    {
+      "attraction_id": 16,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 16,
+      "tag": "wildlife"
+    },
+    {
+      "attraction_id": 16,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 16,
+      "tag": "safari"
+    },
+    {
+      "attraction_id": 17,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 17,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 17,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 18,
+      "tag": "animals"
+    },
+    {
+      "attraction_id": 18,
+      "tag": "forest"
+    },
+    {
+      "attraction_id": 18,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 18,
+      "tag": "wildlife"
+    },
+    {
+      "attraction_id": 18,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 19,
+      "tag": "safari"
+    },
+    {
+      "attraction_id": 19,
+      "tag": "conservation"
+    },
+    {
+      "attraction_id": 19,
+      "tag": "wildlife"
+    },
+    {
+      "attraction_id": 19,
+      "tag": "animals"
+    },
+    {
+      "attraction_id": 19,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 19,
+      "tag": "forest"
+    },
+    {
+      "attraction_id": 20,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 20,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 20,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 20,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 21,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 21,
+      "tag": "scenic"
+    },
+    {
+      "attraction_id": 21,
+      "tag": "water sports"
+    },
+    {
+      "attraction_id": 21,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 22,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 22,
+      "tag": "scenic"
+    },
+    {
+      "attraction_id": 22,
+      "tag": "water sports"
+    },
+    {
+      "attraction_id": 23,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 23,
+      "tag": "heritage"
+    },
+    {
+      "attraction_id": 23,
+      "tag": "ancient"
+    },
+    {
+      "attraction_id": 24,
+      "tag": "hill station"
+    },
+    {
+      "attraction_id": 24,
+      "tag": "trekking"
+    },
+    {
+      "attraction_id": 24,
+      "tag": "climate"
+    },
+    {
+      "attraction_id": 24,
+      "tag": "sunrise"
+    },
+    {
+      "attraction_id": 24,
+      "tag": "sunset"
+    },
+    {
+      "attraction_id": 25,
+      "tag": "trekking"
+    },
+    {
+      "attraction_id": 25,
+      "tag": "climate"
+    },
+    {
+      "attraction_id": 25,
+      "tag": "sunrise"
+    },
+    {
+      "attraction_id": 25,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 25,
+      "tag": "sunset"
+    },
+    {
+      "attraction_id": 26,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 26,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 26,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 26,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 27,
+      "tag": "forest"
+    },
+    {
+      "attraction_id": 27,
+      "tag": "conservation"
+    },
+    {
+      "attraction_id": 27,
+      "tag": "animals"
+    },
+    {
+      "attraction_id": 27,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 27,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 27,
+      "tag": "safari"
+    },
+    {
+      "attraction_id": 28,
+      "tag": "wildlife"
+    },
+    {
+      "attraction_id": 28,
+      "tag": "forest"
+    },
+    {
+      "attraction_id": 28,
+      "tag": "animals"
+    },
+    {
+      "attraction_id": 29,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 29,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 29,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 29,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 30,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 30,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 30,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 30,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 31,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 31,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 31,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 31,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 32,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 32,
+      "tag": "animals"
+    },
+    {
+      "attraction_id": 32,
+      "tag": "wildlife"
+    },
+    {
+      "attraction_id": 32,
+      "tag": "conservation"
+    },
+    {
+      "attraction_id": 32,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 33,
+      "tag": "water sports"
+    },
+    {
+      "attraction_id": 33,
+      "tag": "scenic"
+    },
+    {
+      "attraction_id": 33,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 33,
+      "tag": "picnic"
+    },
+    {
+      "attraction_id": 34,
+      "tag": "conservation"
+    },
+    {
+      "attraction_id": 34,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 34,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 34,
+      "tag": "safari"
+    },
+    {
+      "attraction_id": 34,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 35,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 35,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 35,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 35,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 36,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 36,
+      "tag": "photography"
+    },
+    {
+      "attraction_id": 36,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 36,
+      "tag": "waterfall"
+    },
+    {
+      "attraction_id": 37,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 37,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 37,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 38,
+      "tag": "temple"
+    },
+    {
+      "attraction_id": 38,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 38,
+      "tag": "spiritual"
+    },
+    {
+      "attraction_id": 38,
+      "tag": "religious"
+    },
+    {
+      "attraction_id": 38,
+      "tag": "sacred"
+    },
+    {
+      "attraction_id": 38,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 39,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 39,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 39,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 39,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 40,
+      "tag": "monument"
+    },
+    {
+      "attraction_id": 40,
+      "tag": "architecture"
+    },
+    {
+      "attraction_id": 40,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 41,
+      "tag": "spiritual"
+    },
+    {
+      "attraction_id": 41,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 41,
+      "tag": "temple"
+    },
+    {
+      "attraction_id": 42,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 42,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 42,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 42,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 43,
+      "tag": "temple"
+    },
+    {
+      "attraction_id": 43,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 43,
+      "tag": "worship"
+    },
+    {
+      "attraction_id": 43,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 43,
+      "tag": "religious"
+    },
+    {
+      "attraction_id": 44,
+      "tag": "sunrise"
+    },
+    {
+      "attraction_id": 44,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 44,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 44,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 44,
+      "tag": "trekking"
+    },
+    {
+      "attraction_id": 45,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 45,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 45,
+      "tag": "attraction"
+    },
+    {
+      "attraction_id": 45,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 46,
+      "tag": "hill station"
+    },
+    {
+      "attraction_id": 46,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 46,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 47,
+      "tag": "water sports"
+    },
+    {
+      "attraction_id": 47,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 47,
+      "tag": "boating"
+    },
+    {
+      "attraction_id": 47,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 47,
+      "tag": "lake"
+    },
+    {
+      "attraction_id": 47,
+      "tag": "scenic"
+    },
+    {
+      "attraction_id": 48,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 48,
+      "tag": "forest"
+    },
+    {
+      "attraction_id": 48,
+      "tag": "wildlife"
+    },
+    {
+      "attraction_id": 49,
+      "tag": "trekking"
+    },
+    {
+      "attraction_id": 49,
+      "tag": "photography"
+    },
+    {
+      "attraction_id": 49,
+      "tag": "nature"
+    },
+    {
+      "attraction_id": 49,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 49,
+      "tag": "monsoon"
+    },
+    {
+      "attraction_id": 50,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 50,
+      "tag": "jharkhand"
+    },
+    {
+      "attraction_id": 50,
+      "tag": "tourism"
+    },
+    {
+      "attraction_id": 50,
+      "tag": "attraction"
+    }
+  ],
+  "nearby_hotels": [
+    {
+      "attraction_id": 1,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 1,
+      "hotel_name": "Hotel Green Park"
+    },
+    {
+      "attraction_id": 1,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 2,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 2,
+      "hotel_name": "Hotel Green Park"
+    },
+    {
+      "attraction_id": 3,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 3,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 3,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 3,
+      "hotel_name": "Treebo Hotels"
+    },
+    {
+      "attraction_id": 4,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 4,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 4,
+      "hotel_name": "Hotel Capitol Hill"
+    },
+    {
+      "attraction_id": 5,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 5,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 5,
+      "hotel_name": "BNR Hotel"
+    },
+    {
+      "attraction_id": 6,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 6,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 6,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 6,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 6,
+      "hotel_name": "Treebo Hotels"
+    },
+    {
+      "attraction_id": 7,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 7,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 7,
+      "hotel_name": "BNR Hotel"
+    },
+    {
+      "attraction_id": 7,
+      "hotel_name": "Hotel Yuvraj Palace"
+    },
+    {
+      "attraction_id": 7,
+      "hotel_name": "Radisson Blu Hotel"
+    },
+    {
+      "attraction_id": 8,
+      "hotel_name": "Hotel Capitol Hill"
+    },
+    {
+      "attraction_id": 8,
+      "hotel_name": "Hotel Yuvraj Palace"
+    },
+    {
+      "attraction_id": 8,
+      "hotel_name": "Treebo Hotels"
+    },
+    {
+      "attraction_id": 9,
+      "hotel_name": "Hotel Capitol Hill"
+    },
+    {
+      "attraction_id": 9,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 9,
+      "hotel_name": "Hotel International"
+    },
+    {
+      "attraction_id": 9,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 10,
+      "hotel_name": "Hotel Capitol Hill"
+    },
+    {
+      "attraction_id": 10,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 11,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 11,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 11,
+      "hotel_name": "Treebo Hotels"
+    },
+    {
+      "attraction_id": 11,
+      "hotel_name": "Hotel Green Park"
+    },
+    {
+      "attraction_id": 12,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 12,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 12,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 12,
+      "hotel_name": "Treebo Hotels"
+    },
+    {
+      "attraction_id": 13,
+      "hotel_name": "Hotel Capitol Hill"
+    },
+    {
+      "attraction_id": 13,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 13,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 13,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 14,
+      "hotel_name": "Hotel Yuvraj Palace"
+    },
+    {
+      "attraction_id": 14,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 15,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 15,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 15,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 15,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 16,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 16,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 16,
+      "hotel_name": "Radisson Blu Hotel"
+    },
+    {
+      "attraction_id": 17,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 17,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 17,
+      "hotel_name": "BNR Hotel"
+    },
+    {
+      "attraction_id": 17,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 18,
+      "hotel_name": "Hotel International"
+    },
+    {
+      "attraction_id": 18,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 18,
+      "hotel_name": "BNR Hotel"
+    },
+    {
+      "attraction_id": 19,
+      "hotel_name": "Hotel Green Park"
+    },
+    {
+      "attraction_id": 19,
+      "hotel_name": "Hotel Yuvraj Palace"
+    },
+    {
+      "attraction_id": 20,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 20,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 20,
+      "hotel_name": "Radisson Blu Hotel"
+    },
+    {
+      "attraction_id": 20,
+      "hotel_name": "Hotel Green Park"
+    },
+    {
+      "attraction_id": 20,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 21,
+      "hotel_name": "Hotel Green Park"
+    },
+    {
+      "attraction_id": 21,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 21,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 22,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 22,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 22,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 22,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 23,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 23,
+      "hotel_name": "Hotel Yuvraj Palace"
+    },
+    {
+      "attraction_id": 23,
+      "hotel_name": "Hotel Green Park"
+    },
+    {
+      "attraction_id": 23,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 24,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 24,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 24,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 25,
+      "hotel_name": "Treebo Hotels"
+    },
+    {
+      "attraction_id": 25,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 26,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 26,
+      "hotel_name": "Hotel International"
+    },
+    {
+      "attraction_id": 27,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 27,
+      "hotel_name": "Treebo Hotels"
+    },
+    {
+      "attraction_id": 27,
+      "hotel_name": "Hotel Green Park"
+    },
+    {
+      "attraction_id": 28,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 28,
+      "hotel_name": "Radisson Blu Hotel"
+    },
+    {
+      "attraction_id": 28,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 28,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 28,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 29,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 29,
+      "hotel_name": "Hotel International"
+    },
+    {
+      "attraction_id": 30,
+      "hotel_name": "Treebo Hotels"
+    },
+    {
+      "attraction_id": 30,
+      "hotel_name": "BNR Hotel"
+    },
+    {
+      "attraction_id": 30,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 30,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 30,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 31,
+      "hotel_name": "Hotel Yuvraj Palace"
+    },
+    {
+      "attraction_id": 31,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 31,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 32,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 32,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 33,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 33,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 34,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 34,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 34,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 34,
+      "hotel_name": "Radisson Blu Hotel"
+    },
+    {
+      "attraction_id": 35,
+      "hotel_name": "Radisson Blu Hotel"
+    },
+    {
+      "attraction_id": 35,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 35,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 35,
+      "hotel_name": "BNR Hotel"
+    },
+    {
+      "attraction_id": 36,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 36,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 37,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 37,
+      "hotel_name": "Radisson Blu Hotel"
+    },
+    {
+      "attraction_id": 38,
+      "hotel_name": "Hotel Yuvraj Palace"
+    },
+    {
+      "attraction_id": 38,
+      "hotel_name": "Hotel International"
+    },
+    {
+      "attraction_id": 39,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 39,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 40,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 40,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 40,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 40,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 40,
+      "hotel_name": "Hotel Capitol Hill"
+    },
+    {
+      "attraction_id": 41,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 41,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 42,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 42,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 43,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 43,
+      "hotel_name": "BNR Hotel"
+    },
+    {
+      "attraction_id": 43,
+      "hotel_name": "Hotel International"
+    },
+    {
+      "attraction_id": 44,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 44,
+      "hotel_name": "Radisson Blu Hotel"
+    },
+    {
+      "attraction_id": 44,
+      "hotel_name": "Hotel Yuvraj Palace"
+    },
+    {
+      "attraction_id": 44,
+      "hotel_name": "Treebo Hotels"
+    },
+    {
+      "attraction_id": 45,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 45,
+      "hotel_name": "BNR Hotel"
+    },
+    {
+      "attraction_id": 45,
+      "hotel_name": "Hotel Yuvraj Palace"
+    },
+    {
+      "attraction_id": 45,
+      "hotel_name": "Hotel International"
+    },
+    {
+      "attraction_id": 45,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 46,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 46,
+      "hotel_name": "Hotel International"
+    },
+    {
+      "attraction_id": 47,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 47,
+      "hotel_name": "BNR Hotel"
+    },
+    {
+      "attraction_id": 47,
+      "hotel_name": "Mayfair Lagoon"
+    },
+    {
+      "attraction_id": 47,
+      "hotel_name": "Hotel Yuvraj Palace"
+    },
+    {
+      "attraction_id": 48,
+      "hotel_name": "Hotel Akash Deep"
+    },
+    {
+      "attraction_id": 48,
+      "hotel_name": "Hotel Jamshedpur"
+    },
+    {
+      "attraction_id": 48,
+      "hotel_name": "Hotel Pine Borough"
+    },
+    {
+      "attraction_id": 49,
+      "hotel_name": "Ginger Hotels"
+    },
+    {
+      "attraction_id": 49,
+      "hotel_name": "OYO Hotels"
+    },
+    {
+      "attraction_id": 49,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 49,
+      "hotel_name": "The Lalit Great Eastern Hotel"
+    },
+    {
+      "attraction_id": 50,
+      "hotel_name": "Hotel Samrat International"
+    },
+    {
+      "attraction_id": 50,
+      "hotel_name": "Hotel International"
+    },
+    {
+      "attraction_id": 50,
+      "hotel_name": "Hotel Green Park"
+    }
+  ],
+  "nearby_restaurants": [
+    {
+      "attraction_id": 1,
+      "restaurant_name": "Domino's Pizza"
+    },
+    {
+      "attraction_id": 1,
+      "restaurant_name": "Mughal Darbar"
+    },
+    {
+      "attraction_id": 2,
+      "restaurant_name": "Chinese Corner"
+    },
+    {
+      "attraction_id": 2,
+      "restaurant_name": "Garden Restaurant"
+    },
+    {
+      "attraction_id": 3,
+      "restaurant_name": "Pizza Hut"
+    },
+    {
+      "attraction_id": 3,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 3,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 3,
+      "restaurant_name": "Heritage Restaurant"
+    },
+    {
+      "attraction_id": 4,
+      "restaurant_name": "Cafe Coffee Day"
+    },
+    {
+      "attraction_id": 4,
+      "restaurant_name": "Biryani House"
+    },
+    {
+      "attraction_id": 4,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 4,
+      "restaurant_name": "Pizza Hut"
+    },
+    {
+      "attraction_id": 5,
+      "restaurant_name": "Chinese Corner"
+    },
+    {
+      "attraction_id": 5,
+      "restaurant_name": "Rooftop Cafe"
+    },
+    {
+      "attraction_id": 6,
+      "restaurant_name": "South Indian Restaurant"
+    },
+    {
+      "attraction_id": 6,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 7,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 7,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 7,
+      "restaurant_name": "Kaveri Restaurant"
+    },
+    {
+      "attraction_id": 8,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 8,
+      "restaurant_name": "Garden Restaurant"
+    },
+    {
+      "attraction_id": 8,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 8,
+      "restaurant_name": "Punjabi Tadka"
+    },
+    {
+      "attraction_id": 9,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 9,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 9,
+      "restaurant_name": "Rooftop Cafe"
+    },
+    {
+      "attraction_id": 9,
+      "restaurant_name": "Chinese Corner"
+    },
+    {
+      "attraction_id": 10,
+      "restaurant_name": "South Indian Restaurant"
+    },
+    {
+      "attraction_id": 10,
+      "restaurant_name": "Kaveri Restaurant"
+    },
+    {
+      "attraction_id": 10,
+      "restaurant_name": "Biryani House"
+    },
+    {
+      "attraction_id": 10,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 11,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 11,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 11,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 11,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 12,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 12,
+      "restaurant_name": "Garden Restaurant"
+    },
+    {
+      "attraction_id": 12,
+      "restaurant_name": "Punjabi Tadka"
+    },
+    {
+      "attraction_id": 13,
+      "restaurant_name": "Mughal Darbar"
+    },
+    {
+      "attraction_id": 13,
+      "restaurant_name": "South Indian Restaurant"
+    },
+    {
+      "attraction_id": 13,
+      "restaurant_name": "Cafe Coffee Day"
+    },
+    {
+      "attraction_id": 13,
+      "restaurant_name": "Kaveri Restaurant"
+    },
+    {
+      "attraction_id": 14,
+      "restaurant_name": "Biryani House"
+    },
+    {
+      "attraction_id": 14,
+      "restaurant_name": "Chinese Corner"
+    },
+    {
+      "attraction_id": 14,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 15,
+      "restaurant_name": "Mughal Darbar"
+    },
+    {
+      "attraction_id": 15,
+      "restaurant_name": "Rooftop Cafe"
+    },
+    {
+      "attraction_id": 16,
+      "restaurant_name": "Punjabi Tadka"
+    },
+    {
+      "attraction_id": 16,
+      "restaurant_name": "Mughal Darbar"
+    },
+    {
+      "attraction_id": 16,
+      "restaurant_name": "South Indian Restaurant"
+    },
+    {
+      "attraction_id": 17,
+      "restaurant_name": "South Indian Restaurant"
+    },
+    {
+      "attraction_id": 17,
+      "restaurant_name": "Kaveri Restaurant"
+    },
+    {
+      "attraction_id": 17,
+      "restaurant_name": "Heritage Restaurant"
+    },
+    {
+      "attraction_id": 17,
+      "restaurant_name": "Family Restaurant"
+    },
+    {
+      "attraction_id": 18,
+      "restaurant_name": "Punjabi Tadka"
+    },
+    {
+      "attraction_id": 18,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 18,
+      "restaurant_name": "Pizza Hut"
+    },
+    {
+      "attraction_id": 18,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 18,
+      "restaurant_name": "Domino's Pizza"
+    },
+    {
+      "attraction_id": 19,
+      "restaurant_name": "Cafe Coffee Day"
+    },
+    {
+      "attraction_id": 19,
+      "restaurant_name": "Punjabi Tadka"
+    },
+    {
+      "attraction_id": 19,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 19,
+      "restaurant_name": "Mughal Darbar"
+    },
+    {
+      "attraction_id": 20,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 20,
+      "restaurant_name": "Cafe Coffee Day"
+    },
+    {
+      "attraction_id": 21,
+      "restaurant_name": "Garden Restaurant"
+    },
+    {
+      "attraction_id": 21,
+      "restaurant_name": "Family Restaurant"
+    },
+    {
+      "attraction_id": 21,
+      "restaurant_name": "Kaveri Restaurant"
+    },
+    {
+      "attraction_id": 21,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 21,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 22,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 22,
+      "restaurant_name": "Kaveri Restaurant"
+    },
+    {
+      "attraction_id": 23,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 23,
+      "restaurant_name": "Chinese Corner"
+    },
+    {
+      "attraction_id": 23,
+      "restaurant_name": "Biryani House"
+    },
+    {
+      "attraction_id": 24,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 24,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 24,
+      "restaurant_name": "South Indian Restaurant"
+    },
+    {
+      "attraction_id": 24,
+      "restaurant_name": "Cafe Coffee Day"
+    },
+    {
+      "attraction_id": 25,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 25,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 25,
+      "restaurant_name": "Punjabi Tadka"
+    },
+    {
+      "attraction_id": 26,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 26,
+      "restaurant_name": "Family Restaurant"
+    },
+    {
+      "attraction_id": 26,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 26,
+      "restaurant_name": "Mughal Darbar"
+    },
+    {
+      "attraction_id": 26,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 27,
+      "restaurant_name": "Rooftop Cafe"
+    },
+    {
+      "attraction_id": 27,
+      "restaurant_name": "Chinese Corner"
+    },
+    {
+      "attraction_id": 27,
+      "restaurant_name": "Mughal Darbar"
+    },
+    {
+      "attraction_id": 28,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 28,
+      "restaurant_name": "Domino's Pizza"
+    },
+    {
+      "attraction_id": 28,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 29,
+      "restaurant_name": "Garden Restaurant"
+    },
+    {
+      "attraction_id": 29,
+      "restaurant_name": "Rooftop Cafe"
+    },
+    {
+      "attraction_id": 29,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 30,
+      "restaurant_name": "Heritage Restaurant"
+    },
+    {
+      "attraction_id": 30,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 30,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 31,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 31,
+      "restaurant_name": "Rooftop Cafe"
+    },
+    {
+      "attraction_id": 31,
+      "restaurant_name": "Family Restaurant"
+    },
+    {
+      "attraction_id": 31,
+      "restaurant_name": "Pizza Hut"
+    },
+    {
+      "attraction_id": 32,
+      "restaurant_name": "Biryani House"
+    },
+    {
+      "attraction_id": 32,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 32,
+      "restaurant_name": "Domino's Pizza"
+    },
+    {
+      "attraction_id": 33,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 33,
+      "restaurant_name": "Cafe Coffee Day"
+    },
+    {
+      "attraction_id": 33,
+      "restaurant_name": "Pizza Hut"
+    },
+    {
+      "attraction_id": 33,
+      "restaurant_name": "Biryani House"
+    },
+    {
+      "attraction_id": 33,
+      "restaurant_name": "Chinese Corner"
+    },
+    {
+      "attraction_id": 34,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 34,
+      "restaurant_name": "Rooftop Cafe"
+    },
+    {
+      "attraction_id": 34,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 34,
+      "restaurant_name": "Pizza Hut"
+    },
+    {
+      "attraction_id": 35,
+      "restaurant_name": "Cafe Coffee Day"
+    },
+    {
+      "attraction_id": 35,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 36,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 36,
+      "restaurant_name": "Chinese Corner"
+    },
+    {
+      "attraction_id": 37,
+      "restaurant_name": "Cafe Coffee Day"
+    },
+    {
+      "attraction_id": 37,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 37,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 37,
+      "restaurant_name": "Garden Restaurant"
+    },
+    {
+      "attraction_id": 37,
+      "restaurant_name": "Pizza Hut"
+    },
+    {
+      "attraction_id": 38,
+      "restaurant_name": "Family Restaurant"
+    },
+    {
+      "attraction_id": 38,
+      "restaurant_name": "Chinese Corner"
+    },
+    {
+      "attraction_id": 38,
+      "restaurant_name": "Punjabi Tadka"
+    },
+    {
+      "attraction_id": 38,
+      "restaurant_name": "Mughal Darbar"
+    },
+    {
+      "attraction_id": 38,
+      "restaurant_name": "South Indian Restaurant"
+    },
+    {
+      "attraction_id": 39,
+      "restaurant_name": "Biryani House"
+    },
+    {
+      "attraction_id": 39,
+      "restaurant_name": "Family Restaurant"
+    },
+    {
+      "attraction_id": 40,
+      "restaurant_name": "Punjabi Tadka"
+    },
+    {
+      "attraction_id": 40,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 41,
+      "restaurant_name": "Garden Restaurant"
+    },
+    {
+      "attraction_id": 41,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 42,
+      "restaurant_name": "South Indian Restaurant"
+    },
+    {
+      "attraction_id": 42,
+      "restaurant_name": "Biryani House"
+    },
+    {
+      "attraction_id": 42,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 42,
+      "restaurant_name": "Mughal Darbar"
+    },
+    {
+      "attraction_id": 43,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 43,
+      "restaurant_name": "Local Dhaba"
+    },
+    {
+      "attraction_id": 43,
+      "restaurant_name": "Garden Restaurant"
+    },
+    {
+      "attraction_id": 43,
+      "restaurant_name": "Rooftop Cafe"
+    },
+    {
+      "attraction_id": 43,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 44,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 44,
+      "restaurant_name": "Family Restaurant"
+    },
+    {
+      "attraction_id": 45,
+      "restaurant_name": "Punjabi Tadka"
+    },
+    {
+      "attraction_id": 45,
+      "restaurant_name": "Garden Restaurant"
+    },
+    {
+      "attraction_id": 45,
+      "restaurant_name": "Rooftop Cafe"
+    },
+    {
+      "attraction_id": 45,
+      "restaurant_name": "KFC"
+    },
+    {
+      "attraction_id": 46,
+      "restaurant_name": "Family Restaurant"
+    },
+    {
+      "attraction_id": 46,
+      "restaurant_name": "Pizza Hut"
+    },
+    {
+      "attraction_id": 46,
+      "restaurant_name": "Domino's Pizza"
+    },
+    {
+      "attraction_id": 47,
+      "restaurant_name": "Heritage Restaurant"
+    },
+    {
+      "attraction_id": 47,
+      "restaurant_name": "Mughal Darbar"
+    },
+    {
+      "attraction_id": 47,
+      "restaurant_name": "Biryani House"
+    },
+    {
+      "attraction_id": 47,
+      "restaurant_name": "Street Food Center"
+    },
+    {
+      "attraction_id": 47,
+      "restaurant_name": "Family Restaurant"
+    },
+    {
+      "attraction_id": 48,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 48,
+      "restaurant_name": "South Indian Restaurant"
+    },
+    {
+      "attraction_id": 48,
+      "restaurant_name": "Pizza Hut"
+    },
+    {
+      "attraction_id": 48,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 48,
+      "restaurant_name": "Domino's Pizza"
+    },
+    {
+      "attraction_id": 49,
+      "restaurant_name": "Barista"
+    },
+    {
+      "attraction_id": 49,
+      "restaurant_name": "Pizza Hut"
+    },
+    {
+      "attraction_id": 49,
+      "restaurant_name": "Thali Restaurant"
+    },
+    {
+      "attraction_id": 50,
+      "restaurant_name": "Biryani House"
+    },
+    {
+      "attraction_id": 50,
+      "restaurant_name": "Garden Restaurant"
+    }
+  ],
+  "nearby_hospitals": [
+    {
+      "attraction_id": 1,
+      "hospital_name": "Bramhachari Hospital"
+    },
+    {
+      "attraction_id": 1,
+      "hospital_name": "Government Hospital"
+    },
+    {
+      "attraction_id": 2,
+      "hospital_name": "Private Nursing Home"
+    },
+    {
+      "attraction_id": 2,
+      "hospital_name": "Apollo Clinic"
+    },
+    {
+      "attraction_id": 3,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 3,
+      "hospital_name": "Emergency Care Center"
+    },
+    {
+      "attraction_id": 3,
+      "hospital_name": "Max Healthcare"
+    },
+    {
+      "attraction_id": 4,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 5,
+      "hospital_name": "City Hospital"
+    },
+    {
+      "attraction_id": 6,
+      "hospital_name": "Government Hospital"
+    },
+    {
+      "attraction_id": 7,
+      "hospital_name": "Sadar Hospital"
+    },
+    {
+      "attraction_id": 8,
+      "hospital_name": "Fortis Healthcare"
+    },
+    {
+      "attraction_id": 9,
+      "hospital_name": "Private Nursing Home"
+    },
+    {
+      "attraction_id": 10,
+      "hospital_name": "Rajendra Institute of Medical Sciences (RIMS)"
+    },
+    {
+      "attraction_id": 10,
+      "hospital_name": "Government Hospital"
+    },
+    {
+      "attraction_id": 11,
+      "hospital_name": "District Hospital"
+    },
+    {
+      "attraction_id": 11,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 12,
+      "hospital_name": "Max Healthcare"
+    },
+    {
+      "attraction_id": 12,
+      "hospital_name": "Rajendra Institute of Medical Sciences (RIMS)"
+    },
+    {
+      "attraction_id": 13,
+      "hospital_name": "Community Health Centre"
+    },
+    {
+      "attraction_id": 13,
+      "hospital_name": "Apollo Clinic"
+    },
+    {
+      "attraction_id": 13,
+      "hospital_name": "Government Hospital"
+    },
+    {
+      "attraction_id": 14,
+      "hospital_name": "District Hospital"
+    },
+    {
+      "attraction_id": 15,
+      "hospital_name": "Sadar Hospital"
+    },
+    {
+      "attraction_id": 15,
+      "hospital_name": "Private Nursing Home"
+    },
+    {
+      "attraction_id": 15,
+      "hospital_name": "Apollo Clinic"
+    },
+    {
+      "attraction_id": 16,
+      "hospital_name": "Emergency Care Center"
+    },
+    {
+      "attraction_id": 16,
+      "hospital_name": "Max Healthcare"
+    },
+    {
+      "attraction_id": 17,
+      "hospital_name": "Primary Health Centre"
+    },
+    {
+      "attraction_id": 18,
+      "hospital_name": "Private Nursing Home"
+    },
+    {
+      "attraction_id": 18,
+      "hospital_name": "Specialty Hospital"
+    },
+    {
+      "attraction_id": 18,
+      "hospital_name": "Community Health Centre"
+    },
+    {
+      "attraction_id": 19,
+      "hospital_name": "District Hospital"
+    },
+    {
+      "attraction_id": 20,
+      "hospital_name": "Max Healthcare"
+    },
+    {
+      "attraction_id": 20,
+      "hospital_name": "Government Hospital"
+    },
+    {
+      "attraction_id": 20,
+      "hospital_name": "Apollo Clinic"
+    },
+    {
+      "attraction_id": 21,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 21,
+      "hospital_name": "Emergency Care Center"
+    },
+    {
+      "attraction_id": 22,
+      "hospital_name": "Specialty Hospital"
+    },
+    {
+      "attraction_id": 23,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 23,
+      "hospital_name": "Apollo Clinic"
+    },
+    {
+      "attraction_id": 24,
+      "hospital_name": "City Hospital"
+    },
+    {
+      "attraction_id": 24,
+      "hospital_name": "Community Health Centre"
+    },
+    {
+      "attraction_id": 25,
+      "hospital_name": "City Hospital"
+    },
+    {
+      "attraction_id": 25,
+      "hospital_name": "Rajendra Institute of Medical Sciences (RIMS)"
+    },
+    {
+      "attraction_id": 25,
+      "hospital_name": "Max Healthcare"
+    },
+    {
+      "attraction_id": 26,
+      "hospital_name": "District Hospital"
+    },
+    {
+      "attraction_id": 27,
+      "hospital_name": "Rajendra Institute of Medical Sciences (RIMS)"
+    },
+    {
+      "attraction_id": 27,
+      "hospital_name": "Specialty Hospital"
+    },
+    {
+      "attraction_id": 28,
+      "hospital_name": "Rajendra Institute of Medical Sciences (RIMS)"
+    },
+    {
+      "attraction_id": 29,
+      "hospital_name": "Primary Health Centre"
+    },
+    {
+      "attraction_id": 30,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 30,
+      "hospital_name": "Private Nursing Home"
+    },
+    {
+      "attraction_id": 31,
+      "hospital_name": "Emergency Care Center"
+    },
+    {
+      "attraction_id": 31,
+      "hospital_name": "Government Hospital"
+    },
+    {
+      "attraction_id": 32,
+      "hospital_name": "Emergency Care Center"
+    },
+    {
+      "attraction_id": 32,
+      "hospital_name": "Sadar Hospital"
+    },
+    {
+      "attraction_id": 33,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 34,
+      "hospital_name": "Rajendra Institute of Medical Sciences (RIMS)"
+    },
+    {
+      "attraction_id": 34,
+      "hospital_name": "Fortis Healthcare"
+    },
+    {
+      "attraction_id": 35,
+      "hospital_name": "Emergency Care Center"
+    },
+    {
+      "attraction_id": 35,
+      "hospital_name": "Rajendra Institute of Medical Sciences (RIMS)"
+    },
+    {
+      "attraction_id": 36,
+      "hospital_name": "Max Healthcare"
+    },
+    {
+      "attraction_id": 36,
+      "hospital_name": "Specialty Hospital"
+    },
+    {
+      "attraction_id": 37,
+      "hospital_name": "Rajendra Institute of Medical Sciences (RIMS)"
+    },
+    {
+      "attraction_id": 37,
+      "hospital_name": "Fortis Healthcare"
+    },
+    {
+      "attraction_id": 37,
+      "hospital_name": "District Hospital"
+    },
+    {
+      "attraction_id": 38,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 38,
+      "hospital_name": "Community Health Centre"
+    },
+    {
+      "attraction_id": 39,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 40,
+      "hospital_name": "Private Nursing Home"
+    },
+    {
+      "attraction_id": 41,
+      "hospital_name": "Fortis Healthcare"
+    },
+    {
+      "attraction_id": 41,
+      "hospital_name": "Primary Health Centre"
+    },
+    {
+      "attraction_id": 41,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 42,
+      "hospital_name": "City Hospital"
+    },
+    {
+      "attraction_id": 42,
+      "hospital_name": "Community Health Centre"
+    },
+    {
+      "attraction_id": 42,
+      "hospital_name": "Primary Health Centre"
+    },
+    {
+      "attraction_id": 43,
+      "hospital_name": "Apollo Clinic"
+    },
+    {
+      "attraction_id": 43,
+      "hospital_name": "Emergency Care Center"
+    },
+    {
+      "attraction_id": 43,
+      "hospital_name": "Max Healthcare"
+    },
+    {
+      "attraction_id": 44,
+      "hospital_name": "Apollo Clinic"
+    },
+    {
+      "attraction_id": 44,
+      "hospital_name": "Max Healthcare"
+    },
+    {
+      "attraction_id": 45,
+      "hospital_name": "Government Hospital"
+    },
+    {
+      "attraction_id": 45,
+      "hospital_name": "Bramhachari Hospital"
+    },
+    {
+      "attraction_id": 45,
+      "hospital_name": "Private Nursing Home"
+    },
+    {
+      "attraction_id": 46,
+      "hospital_name": "Community Health Centre"
+    },
+    {
+      "attraction_id": 46,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 47,
+      "hospital_name": "Max Healthcare"
+    },
+    {
+      "attraction_id": 47,
+      "hospital_name": "Bramhachari Hospital"
+    },
+    {
+      "attraction_id": 48,
+      "hospital_name": "Max Healthcare"
+    },
+    {
+      "attraction_id": 48,
+      "hospital_name": "Tata Main Hospital"
+    },
+    {
+      "attraction_id": 49,
+      "hospital_name": "Specialty Hospital"
+    },
+    {
+      "attraction_id": 50,
+      "hospital_name": "Max Healthcare"
+    }
+  ],
+  "activities": [
+    {
+      "attraction_id": 1,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 1,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 1,
+      "activity": "Local cuisine tasting"
+    },
+    {
+      "attraction_id": 1,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 1,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 1,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 1,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 2,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 2,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 2,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 2,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 2,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 2,
+      "activity": "Jungle safari"
+    },
+    {
+      "attraction_id": 3,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 3,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 3,
+      "activity": "Photography"
+    },
+    {
+      "attraction_id": 3,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 4,
+      "activity": "Rock climbing"
+    },
+    {
+      "attraction_id": 4,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 4,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 4,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 4,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 4,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 5,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 5,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 5,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 6,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 6,
+      "activity": "Jungle safari"
+    },
+    {
+      "attraction_id": 6,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 6,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 6,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 6,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 7,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 7,
+      "activity": "Adventure sports"
+    },
+    {
+      "attraction_id": 7,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 8,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 8,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 8,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 8,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 8,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 8,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 9,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 9,
+      "activity": "Jungle safari"
+    },
+    {
+      "attraction_id": 9,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 9,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 9,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 10,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 10,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 10,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 10,
+      "activity": "Jungle safari"
+    },
+    {
+      "attraction_id": 11,
+      "activity": "Photography"
+    },
+    {
+      "attraction_id": 11,
+      "activity": "Local cuisine tasting"
+    },
+    {
+      "attraction_id": 11,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 11,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 12,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 12,
+      "activity": "Rock climbing"
+    },
+    {
+      "attraction_id": 12,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 12,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 12,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 12,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 13,
+      "activity": "Jungle safari"
+    },
+    {
+      "attraction_id": 13,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 13,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 14,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 14,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 14,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 14,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 14,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 14,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 14,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 15,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 15,
+      "activity": "Local cuisine tasting"
+    },
+    {
+      "attraction_id": 15,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 15,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 15,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 15,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 16,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 16,
+      "activity": "Rock climbing"
+    },
+    {
+      "attraction_id": 16,
+      "activity": "Photography"
+    },
+    {
+      "attraction_id": 16,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 17,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 17,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 17,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 17,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 17,
+      "activity": "Local cuisine tasting"
+    },
+    {
+      "attraction_id": 17,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 18,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 18,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 18,
+      "activity": "Local cuisine tasting"
+    },
+    {
+      "attraction_id": 18,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 19,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 19,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 19,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 20,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 20,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 20,
+      "activity": "Adventure sports"
+    },
+    {
+      "attraction_id": 20,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 20,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 20,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 21,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 21,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 21,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 21,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 21,
+      "activity": "Jungle safari"
+    },
+    {
+      "attraction_id": 22,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 22,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 22,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 22,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 22,
+      "activity": "Rock climbing"
+    },
+    {
+      "attraction_id": 23,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 23,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 23,
+      "activity": "Photography"
+    },
+    {
+      "attraction_id": 23,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 23,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 23,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 24,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 24,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 24,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 24,
+      "activity": "Rock climbing"
+    },
+    {
+      "attraction_id": 24,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 24,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 24,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 25,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 25,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 25,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 25,
+      "activity": "Local cuisine tasting"
+    },
+    {
+      "attraction_id": 25,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 25,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 26,
+      "activity": "Adventure sports"
+    },
+    {
+      "attraction_id": 26,
+      "activity": "Jungle safari"
+    },
+    {
+      "attraction_id": 26,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 26,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 27,
+      "activity": "Rock climbing"
+    },
+    {
+      "attraction_id": 27,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 27,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 27,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 27,
+      "activity": "Photography"
+    },
+    {
+      "attraction_id": 27,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 28,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 28,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 28,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 28,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 29,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 29,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 29,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 29,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 29,
+      "activity": "Photography"
+    },
+    {
+      "attraction_id": 29,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 29,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 30,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 30,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 30,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 30,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 30,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 30,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 31,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 31,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 31,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 31,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 31,
+      "activity": "Adventure sports"
+    },
+    {
+      "attraction_id": 32,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 32,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 32,
+      "activity": "Local cuisine tasting"
+    },
+    {
+      "attraction_id": 32,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 33,
+      "activity": "Local cuisine tasting"
+    },
+    {
+      "attraction_id": 33,
+      "activity": "Photography"
+    },
+    {
+      "attraction_id": 33,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 33,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 34,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 34,
+      "activity": "Adventure sports"
+    },
+    {
+      "attraction_id": 34,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 34,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 34,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 35,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 35,
+      "activity": "Photography"
+    },
+    {
+      "attraction_id": 35,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 36,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 36,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 36,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 36,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 37,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 37,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 37,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 37,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 37,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 37,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 37,
+      "activity": "Local cuisine tasting"
+    },
+    {
+      "attraction_id": 38,
+      "activity": "Jungle safari"
+    },
+    {
+      "attraction_id": 38,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 38,
+      "activity": "Adventure sports"
+    },
+    {
+      "attraction_id": 38,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 38,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 38,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 39,
+      "activity": "Photography"
+    },
+    {
+      "attraction_id": 39,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 39,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 39,
+      "activity": "Jungle safari"
+    },
+    {
+      "attraction_id": 39,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 39,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 40,
+      "activity": "Photography"
+    },
+    {
+      "attraction_id": 40,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 40,
+      "activity": "Fishing"
+    },
+    {
+      "attraction_id": 41,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 41,
+      "activity": "Local cuisine tasting"
+    },
+    {
+      "attraction_id": 41,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 41,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 41,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 41,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 42,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 42,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 42,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 42,
+      "activity": "Jungle safari"
+    },
+    {
+      "attraction_id": 43,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 43,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 43,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 43,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 43,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 44,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 44,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 44,
+      "activity": "Rock climbing"
+    },
+    {
+      "attraction_id": 44,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 45,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 45,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 45,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 45,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 45,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 45,
+      "activity": "Rock climbing"
+    },
+    {
+      "attraction_id": 46,
+      "activity": "Bird watching"
+    },
+    {
+      "attraction_id": 46,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 46,
+      "activity": "Cycling"
+    },
+    {
+      "attraction_id": 46,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 46,
+      "activity": "Trekking"
+    },
+    {
+      "attraction_id": 46,
+      "activity": "Camping"
+    },
+    {
+      "attraction_id": 47,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 47,
+      "activity": "Rock climbing"
+    },
+    {
+      "attraction_id": 47,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 47,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 47,
+      "activity": "Adventure sports"
+    },
+    {
+      "attraction_id": 47,
+      "activity": "Boating"
+    },
+    {
+      "attraction_id": 48,
+      "activity": "Cultural programs"
+    },
+    {
+      "attraction_id": 48,
+      "activity": "Shopping"
+    },
+    {
+      "attraction_id": 48,
+      "activity": "Horse riding"
+    },
+    {
+      "attraction_id": 49,
+      "activity": "Meditation"
+    },
+    {
+      "attraction_id": 49,
+      "activity": "Star gazing"
+    },
+    {
+      "attraction_id": 49,
+      "activity": "Nature walks"
+    },
+    {
+      "attraction_id": 50,
+      "activity": "Adventure sports"
+    },
+    {
+      "attraction_id": 50,
+      "activity": "Picnicking"
+    },
+    {
+      "attraction_id": 50,
+      "activity": "Trekking"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-node_modules/
-Lib/
-Scripts/
-share/
+# created by virtualenv automatically
+/Lib
+/Scripts
+/share
