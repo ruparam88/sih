@@ -82,33 +82,19 @@ class MongoDBRAG:
         # Return top_n results
         return [doc for doc, _ in similarities[:top_n]]
     
-    def generate_response(self, query, max_words=50):
-        """Generate response using retrieved context"""
-        # Retrieve relevant documents
-        retrieved_docs = self.retrieve_from_mongodb(query, top_n=3)
+    def generate_single_itinerary(self, doc, query, max_words=150):
+        """Generate itinerary for a single attraction"""
+        context = doc.get('chunk', '')
         
-        if not retrieved_docs:
-            return "I don't have enough information to answer this question."
-        
-        print('\nRetrieved knowledge:')
-        for doc in retrieved_docs:
-            print(f' - {doc.get("name", "Unknown")} ({doc.get("district", "Unknown")})')
-        
-        # Build context from retrieved documents
-        context_chunks = []
-        for doc in retrieved_docs:
-            context_chunks.append(doc.get('chunk', ''))
-        
-        context = '\n'.join(context_chunks)
-        
-        # Create instruction prompt
+        # Create instruction prompt for single attraction
         instruction_prompt = f"""You are a helpful travel assistant chatbot for Jharkhand tourism.
-Use only the following pieces of context to answer the question.
-Strictly keep the response up to {max_words} words maximum.
-If the answer is not in the context, say "I don't know."
-Don't make up new information.
+Create a detailed day itinerary for the following attraction ONLY.
+Use ONLY the information from this specific attraction.
+Keep the response up to {max_words} words maximum.
+Include: morning/afternoon/evening activities, recommended dining from nearby restaurants, and accommodation suggestions.
+Format the itinerary clearly for one attraction.
 
-Context:
+Attraction Information:
 {context}
 """
         
@@ -117,21 +103,55 @@ Context:
             model=LANGUAGE_MODEL,
             messages=[
                 {'role': 'system', 'content': instruction_prompt},
-                {'role': 'user', 'content': query},
+                {'role': 'user', 'content': f'Create a day itinerary for visiting this place based on: {query}'},
             ],
             stream=True,
         )
         
-        # Print response in real-time
-        print('\nChatbot response:')
+        # Collect response
         response = ""
         for chunk in stream:
             content = chunk['message']['content']
-            print(content, end='', flush=True)
             response += content
-        print()  # New line after response
         
         return response
+    
+    def generate_response(self, query, max_words=150):
+        """Generate separate itineraries for each retrieved attraction"""
+        # Retrieve relevant documents
+        retrieved_docs = self.retrieve_from_mongodb(query, top_n=3)
+        
+        if not retrieved_docs:
+            return "I don't have enough information to answer this question."
+        
+        print('\n' + '='*60)
+        print('RETRIEVED ATTRACTIONS:')
+        print('='*60)
+        for i, doc in enumerate(retrieved_docs, 1):
+            print(f'{i}. {doc.get("name", "Unknown")} - {doc.get("category", "Unknown")} ({doc.get("district", "Unknown")})')
+        print('='*60 + '\n')
+        
+        # Generate separate itinerary for each attraction
+        all_itineraries = []
+        
+        for i, doc in enumerate(retrieved_docs, 1):
+            print(f'\n{"="*60}')
+            print(f'ITINERARY {i}: {doc.get("name", "Unknown")}')
+            print(f'Category: {doc.get("category", "Unknown")} | District: {doc.get("district", "Unknown")}')
+            print(f'{"="*60}\n')
+            
+            itinerary = self.generate_single_itinerary(doc, query, max_words)
+            print(itinerary)
+            print(f'\n{"="*60}\n')
+            
+            all_itineraries.append({
+                'attraction_name': doc.get('name', 'Unknown'),
+                'category': doc.get('category', 'Unknown'),
+                'district': doc.get('district', 'Unknown'),
+                'itinerary': itinerary
+            })
+        
+        return all_itineraries
     
     def add_attraction_to_vectordb(self, attraction_doc):
         """
@@ -204,8 +224,7 @@ Budget Level: {attraction_doc.get('budget_level', 'N/A')}
 # Example usage
 def main():
     # Initialize RAG system
-    # IMPORTANT: Replace with your actual MongoDB Atlas connection string
-    connection_string = "mongodb+srv://CAD:letswinthisguys@sih-2025.xpkq7te.mongodb.net/?retryWrites=true&w=majority&appName=SIH-2025"
+    connection_string = MONGODB_URI
     
     rag = MongoDBRAG(connection_string, DATABASE_NAME)
     
@@ -218,7 +237,7 @@ def main():
     print("Type 'exit' to quit\n")
     
     while True:
-        query = input("Ask me a question: ")
+        query = input("Ask me about tourist attractions: ")
         
         if query.lower() in ['exit', 'quit', 'q']:
             break
@@ -226,8 +245,8 @@ def main():
         if not query.strip():
             continue
         
-        rag.generate_response(query, max_words=50)
-        print("\n" + "="*50 + "\n")
+        rag.generate_response(query, max_words=150)
+        print("\n" + "="*60 + "\n")
     
     # Close connection
     rag.close()
